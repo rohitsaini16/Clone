@@ -1,0 +1,12 @@
+export const products = [
+  { id: '1', title: 'Wireless Headphones', price: 79.99, rating: 4.5, category: 'Electronics', image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80', description: 'Comfortable wireless headphones with long battery.' },
+  { id: '2', title: 'Running Shoes', price: 59.99, rating: 4.2, category: 'Fashion', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80', description: 'Lightweight shoes for everyday runs.' },
+  { id: '3', title: 'Coffee Maker', price: 99.99, rating: 4.7, category: 'Home', image: 'https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=80', description: 'Brew cafe-style coffee at home.' },
+  { id: '4', title: 'Smart Watch', price: 129.99, rating: 4.1, category: 'Electronics', image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80', description: 'Track health and notifications.' },
+  { id: '5', title: 'Yoga Mat', price: 29.99, rating: 4.6, category: 'Sports', image: 'https://images.unsplash.com/photo-1599557497255-a0bce133fc79?auto=format&fit=crop&w=800&q=80', description: 'Non-slip, eco-friendly yoga mat for all exercises.' },
+  { id: '6', title: 'Resistance Bands', price: 14.99, rating: 4.4, category: 'Sports', image: 'https://images.unsplash.com/photo-1598289431512-b97b0917affc?auto=format&fit=crop&w=800&q=80', description: 'Durable resistance bands for workout.' },
+  { id: '7', title: 'Fiction Bestseller: The Journey', price: 19.99, rating: 4.8, category: 'Books', image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80', description: 'A captivating story of adventure and discovery.' },
+  { id: '8', title: 'Cookbook: Recipes from Italy', price: 24.99, rating: 4.3, category: 'Books', image: 'https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?auto=format&fit=crop&w=800&q=80', description: 'Authentic Italian recipes for home cooking.' },
+  { id: '9', title: 'Hydrating Face Serum', price: 34.99, rating: 4.9, category: 'Beauty', image: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=800&q=80', description: 'Revitalize your skin with this deep hydration serum.' },
+  { id: '10', title: 'Minimalist Desk Lamp', price: 45.00, rating: 4.5, category: 'Home', image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80', description: 'Modern touch-sensitive LED desk lamp.' }
+];
